@@ -1,0 +1,365 @@
+!SESSION 2025-09-25 15:01:35.244 -----------------------------------------------
+eclipse.buildId=4.34.0.20241128-0756
+java.version=23.0.2
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ko_KR
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+This is a continuation of log file C:\Users\AI-00\eclipse\java-2024-12\eclipse\configuration\1758780095544.bak_0.log
+Created Time: 2025-09-25 15:01:45.498
+
+!ENTRY org.eclipse.m2e.wtp.jpa 4 0 2025-09-25 15:01:45.500
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.m2e.wtp.jpa [883]
+  Unresolved requirement: Require-Bundle: org.eclipse.jpt.jpa.core; bundle-version="3.3.0"
+    -> Bundle-SymbolicName: org.eclipse.jpt.jpa.core; bundle-version="3.8.0.v202405180120"; singleton:="true"
+       org.eclipse.jpt.jpa.core [759]
+         Unresolved requirement: Require-Bundle: org.eclipse.jpt.jpa.db; bundle-version="[2.0.0,3.0.0)"
+           -> Bundle-SymbolicName: org.eclipse.jpt.jpa.db; bundle-version="2.2.201.v202301061019"; singleton:="true"
+              org.eclipse.jpt.jpa.db [760]
+                Unresolved requirement: Require-Bundle: org.eclipse.datatools.sqltools.editor.core; bundle-version="[1.0.0,3.0.0)"
+                  -> Bundle-SymbolicName: org.eclipse.datatools.sqltools.editor.core; bundle-version="1.3.0.202412071309"; singleton:="true"
+                     org.eclipse.datatools.sqltools.editor.core [639]
+                       Unresolved requirement: Require-Bundle: org.eclipse.datatools.sqltools.result
+                         -> Bundle-SymbolicName: org.eclipse.datatools.sqltools.result; bundle-version="1.5.0.202412160915"; singleton:="true"
+                            org.eclipse.datatools.sqltools.result [642]
+                              Unresolved requirement: Require-Bundle: org.apache.lucene.queryparser; bundle-version="[9.5.0,11.0.0)"
+                                -> Bundle-SymbolicName: org.apache.lucene.queryparser; bundle-version="10.2.1.v20250501-1000"
+                                   org.apache.lucene.queryparser [595]
+                                     Unresolved requirement: Import-Package: org.apache.lucene.queries.intervals; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.queries.intervals; bundle-symbolic-name="org.apache.lucene.queries"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                          org.apache.lucene.queries [594]
+                                            Unresolved requirement: Import-Package: org.apache.lucene.analysis; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.analysis; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                                 org.apache.lucene.core [592]
+                                                   Unresolved requirement: Import-Package: jdk.incubator.vector; resolution:="optional"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.search; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.search; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search.knn,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton,org.apache.lucene.util.hnsw"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.graph; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.graph; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.automaton; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.automaton; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.index; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.index; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.codecs,org.apache.lucene.document,org.apache.lucene.search,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.search.similarities; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.search.similarities; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.mutable; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.mutable; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.document; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.document; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.geo,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.analysis.tokenattributes; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.analysis.tokenattributes; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.analysis.tokenattributes; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.analysis.tokenattributes; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.queries.spans; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.queries.spans; bundle-symbolic-name="org.apache.lucene.queries"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.search.similarities"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.document; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.document; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.geo,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.queries.payloads; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.queries.payloads; bundle-symbolic-name="org.apache.lucene.queries"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.queries.spans,org.apache.lucene.search,org.apache.lucene.util"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.queries.mlt; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.queries.mlt; bundle-symbolic-name="org.apache.lucene.queries"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.search.similarities"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.util.automaton; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.util.automaton; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.index; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.index; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.codecs,org.apache.lucene.document,org.apache.lucene.search,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.analysis; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.analysis; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.internal.hppc; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.internal.hppc; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.sandbox.queries; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.sandbox.queries; bundle-symbolic-name="org.apache.lucene.sandbox"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.search"
+                                          org.apache.lucene.sandbox [596]
+                                            Unresolved requirement: Import-Package: org.apache.lucene.geo; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.geo; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.facet; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.facet; bundle-symbolic-name="org.apache.lucene.facet"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.document,org.apache.lucene.facet.sortedset,org.apache.lucene.facet.taxonomy,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                                 org.apache.lucene.facet [593]
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.internal.hppc; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.internal.hppc; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.util; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.util; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store"
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.analysis; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.analysis; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.index; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.index; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.codecs,org.apache.lucene.document,org.apache.lucene.search,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.store; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.store; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.document; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.document; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.geo,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                                   Unresolved requirement: Import-Package: org.apache.lucene.search; version="[10.2.0,11.0.0)"
+                                                     -> Export-Package: org.apache.lucene.search; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search.knn,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton,org.apache.lucene.util.hnsw"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.search; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.search; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search.knn,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton,org.apache.lucene.util.hnsw"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.analysis.tokenattributes; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.analysis.tokenattributes; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.queries.spans; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.queries.spans; bundle-symbolic-name="org.apache.lucene.queries"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.search.similarities"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.analysis; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.analysis; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.codecs.lucene90.blocktree; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.codecs.lucene90.blocktree; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.codecs,org.apache.lucene.index,org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.facet.range; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.facet.range; bundle-symbolic-name="org.apache.lucene.facet"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.facet,org.apache.lucene.search"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.codecs.lucene95; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.codecs.lucene95; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.codecs.hnsw,org.apache.lucene.codecs.lucene90,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.packed"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.mutable; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.mutable; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.document; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.document; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.geo,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.codecs; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.codecs; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.automaton; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.automaton; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.search.similarities; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.search.similarities; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.store; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.store; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.hnsw; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.hnsw; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.codecs,org.apache.lucene.index,org.apache.lucene.internal.hppc,org.apache.lucene.search,org.apache.lucene.search.knn,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.facet.taxonomy; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.facet.taxonomy; bundle-symbolic-name="org.apache.lucene.facet"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.document,org.apache.lucene.facet,org.apache.lucene.facet.taxonomy.directory,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.index; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.index; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.codecs,org.apache.lucene.document,org.apache.lucene.search,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.util.fst; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.util.fst; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.store,org.apache.lucene.util"
+                                            Unresolved requirement: Import-Package: org.apache.lucene.internal.hppc; version="[10.2.0,11.0.0)"
+                                              -> Export-Package: org.apache.lucene.internal.hppc; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.util"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.util; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.util; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.analysis,org.apache.lucene.index,org.apache.lucene.search,org.apache.lucene.store"
+                                     Unresolved requirement: Import-Package: org.apache.lucene.search; version="[10.2.0,11.0.0)"
+                                       -> Export-Package: org.apache.lucene.search; bundle-symbolic-name="org.apache.lucene.core"; bundle-version="10.2.1.v20250501-1000"; version="10.2.1"; uses:="org.apache.lucene.index,org.apache.lucene.search.knn,org.apache.lucene.search.similarities,org.apache.lucene.store,org.apache.lucene.util,org.apache.lucene.util.automaton,org.apache.lucene.util.hnsw"
+                              Unresolved requirement: Require-Bundle: org.apache.lucene.core; bundle-version="[9.5.0,11.0.0)"
+                                -> Bundle-SymbolicName: org.apache.lucene.core; bundle-version="10.2.1.v20250501-1000"
+  Bundle was not resolved because of a uses constraint violation.
+  org.apache.felix.resolver.reason.ReasonException: Uses constraint violation. Unable to resolve resource org.eclipse.datatools.sqltools.result [osgi.identity; type="osgi.bundle"; version:Version="1.5.0.202412160915"; osgi.identity="org.eclipse.datatools.sqltools.result"; singleton:="true"] because it is exposed to package 'org.apache.lucene.analysis' from resources org.apache.lucene.core [osgi.identity; type="osgi.bundle"; version:Version="9.12.0.v20240929-0900"; osgi.identity="org.apache.lucene.core"] and org.apache.lucene.core [osgi.identity; type="osgi.bundle"; version:Version="10.2.1.v20250501-1000"; osgi.identity="org.apache.lucene.core"] via two dependency chains.
+
+Chain 1:
+  org.eclipse.datatools.sqltools.result [osgi.identity; type="osgi.bundle"; version:Version="1.5.0.202412160915"; osgi.identity="org.eclipse.datatools.sqltools.result"; singleton:="true"]
+    require: (&(osgi.wiring.bundle=org.apache.lucene.core)(&(bundle-version>=9.5.0)(!(bundle-version>=11.0.0))))
+     |
+    provide: osgi.wiring.bundle: org.apache.lucene.core
+  org.apache.lucene.core [osgi.identity; type="osgi.bundle"; version:Version="9.12.0.v20240929-0900"; osgi.identity="org.apache.lucene.core"]
+
+Chain 2:
+  org.eclipse.datatools.sqltools.result [osgi.identity; type="osgi.bundle"; version:Version="1.5.0.202412160915"; osgi.identity="org.eclipse.datatools.sqltools.result"; singleton:="true"]
+    require: (&(osgi.wiring.bundle=org.apache.lucene.queryparser)(&(bundle-version>=9.5.0)(!(bundle-version>=11.0.0))))
+     |
+    provide: osgi.wiring.bundle; bundle-version:Version="10.2.1.v20250501-1000"; osgi.wiring.bundle="org.apache.lucene.queryparser"
+  org.apache.lucene.queryparser [osgi.identity; type="osgi.bundle"; version:Version="10.2.1.v20250501-1000"; osgi.identity="org.apache.lucene.queryparser"]
+    import: (&(osgi.wiring.package=org.apache.lucene.analysis)(&(version>=10.2.0)(!(version>=11.0.0))))
+     |
+    export: osgi.wiring.package: org.apache.lucene.analysis
+  org.apache.lucene.core [osgi.identity; type="osgi.bundle"; version:Version="10.2.1.v20250501-1000"; osgi.identity="org.apache.lucene.core"]
+	at org.eclipse.osgi.container.Module.start(Module.java:493)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2102)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:143)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2093)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2033)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1996)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1912)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.equinox.app 0 0 2025-09-25 15:01:46.771
+!MESSAGE Product org.eclipse.epp.package.java.product could not be found.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-09-25 15:02:04.214
+!MESSAGE Logback config file: C:\Users\AI-00\Desktop\18.BookMarket\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.equinox.event 4 0 2025-09-25 15:02:07.644
+!MESSAGE Exception while dispatching event org.osgi.service.event.Event [topic=org/eclipse/e4/ui/model/ui/ElementContainer/children/ADD] {ChangedElement=navigate=org.eclipse.e4.ui.model.application.ui.menu.impl.MenuImpl@72cb5d7d (tags: [Opaque], contributorURI: null) (widget: null, renderer: null, toBeRendered: true, onTop: false, visible: true, containerData: null, accessibilityPhrase: null) (label: &Navigate, iconURI: null, tooltip: null, mnemonics: null) (enabled: true), org.eclipse.e4.data={ChangedElement=navigate=org.eclipse.e4.ui.model.application.ui.menu.impl.MenuImpl@72cb5d7d (tags: [Opaque], contributorURI: null) (widget: null, renderer: null, toBeRendered: true, onTop: false, visible: true, containerData: null, accessibilityPhrase: null) (label: &Navigate, iconURI: null, tooltip: null, mnemonics: null) (enabled: true), AttName=children, EventType=ADD, Position=9, Widget=null, NewValue=org.eclipse.pde.ui.openPluginArtifact=org.eclipse.e4.ui.model.application.ui.menu.impl.HandledMenuItemImpl@53a20aab (tags: [], contributorURI: null) (widget: MenuItem {}, renderer: org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer@796eeafb, toBeRendered: true, onTop: false, visible: true, containerData: null, accessibilityPhrase: null) (label: Open &Plug-in Artifact..., iconURI: platform:/plugin/org.eclipse.pde.ui/icons/obj16/open_artifact_obj.svg, tooltip: null, enabled: true, selected: false, type: Push) (mnemonics: null) (wbCommand: ParameterizedCommand(Command(org.eclipse.pde.ui.openPluginArtifact,Open Plug-in Artifact,
+		Open a plug-in artifact in the manifest editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.pde.ui.openPluginArtifact"),
+		,,true),null))}, AttName=children, EventType=ADD, Position=9, Widget=null, NewValue=org.eclipse.pde.ui.openPluginArtifact=org.eclipse.e4.ui.model.application.ui.menu.impl.HandledMenuItemImpl@53a20aab (tags: [], contributorURI: null) (widget: MenuItem {}, renderer: org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer@796eeafb, toBeRendered: true, onTop: false, visible: true, containerData: null, accessibilityPhrase: null) (label: Open &Plug-in Artifact..., iconURI: platform:/plugin/org.eclipse.pde.ui/icons/obj16/open_artifact_obj.svg, tooltip: null, enabled: true, selected: false, type: Push) (mnemonics: null) (wbCommand: ParameterizedCommand(Command(org.eclipse.pde.ui.openPluginArtifact,Open Plug-in Artifact,
+		Open a plug-in artifact in the manifest editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.pde.ui.openPluginArtifact"),
+		,,true),null))} to handler org.eclipse.e4.ui.internal.di.UIEventObjectSupplier$UIEventHandler@674f22ce
+!STACK 0
+org.eclipse.e4.core.di.InjectionException: org.eclipse.swt.SWTException: Unsupported or unrecognized format
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:66)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:183)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4941)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.internal.di.UIEventObjectSupplier$UIEventHandler.handleEvent(UIEventObjectSupplier.java:64)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:206)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:201)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:131)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:73)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:44)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:60)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.emf.ecore.util.EcoreEList.dispatchNotification(EcoreEList.java:248)
+	at org.eclipse.emf.common.notify.impl.NotifyingListImpl.addUnique(NotifyingListImpl.java:356)
+	at org.eclipse.emf.common.util.AbstractEList.add(AbstractEList.java:340)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.mergeIntoModel(ContributionRecord.java:250)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.processAddition(MenuManagerRenderer.java:531)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.generateContributions(MenuManagerRenderer.java:514)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.processContributions(MenuManagerRenderer.java:486)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.processContributions(MenuManagerRenderer.java:489)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.createWidget(MenuManagerRenderer.java:412)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$1.run(PartRenderingEngine.java:543)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:527)
+	at org.eclipse.ui.internal.WorkbenchWindow.setup(WorkbenchWindow.java:855)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:977)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:139)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.inject(InjectorImpl.java:95)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.inject(ContextInjectionFactory.java:84)
+	at org.eclipse.ui.internal.Workbench.createWorkbenchWindow(Workbench.java:1535)
+	at org.eclipse.ui.internal.StandardTrim.createStatusLine(StandardTrim.java:106)
+	at org.eclipse.ui.internal.StandardTrim.createWidget(StandardTrim.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:977)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:139)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:386)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:326)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:228)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:93)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:59)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:37)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ToolControlRenderer.createWidget(ToolControlRenderer.java:129)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.workbench.renderers.swt.SWTPartRenderer.processContents(SWTPartRenderer.java:72)
+	at org.eclipse.e4.ui.workbench.renderers.swt.TrimBarRenderer.processContents(TrimBarRenderer.java:106)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:672)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$1.run(PartRenderingEngine.java:543)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:527)
+	at org.eclipse.e4.ui.workbench.renderers.swt.WBWRenderer.processContents(WBWRenderer.java:684)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:672)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1079)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:663)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:570)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.equinox.internal.app.MainApplicationLauncher.run(MainApplicationLauncher.java:37)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:143)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:109)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:439)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:271)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:668)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
+Caused by: org.eclipse.swt.SWTException: Unsupported or unrecognized format
+	at org.eclipse.swt.SWT.error(SWT.java:4922)
+	at org.eclipse.swt.SWT.error(SWT.java:4837)
+	at org.eclipse.swt.SWT.error(SWT.java:4808)
+	at org.eclipse.swt.internal.image.FileFormat.load(FileFormat.java:87)
+	at org.eclipse.swt.graphics.ImageLoader.load(ImageLoader.java:154)
+	at org.eclipse.swt.graphics.ImageDataLoader.load(ImageDataLoader.java:25)
+	at org.eclipse.swt.graphics.ImageData.<init>(ImageData.java:334)
+	at org.eclipse.jface.resource.URLImageDescriptor.getImageData(URLImageDescriptor.java:167)
+	at org.eclipse.jface.resource.URLImageDescriptor.getImageData(URLImageDescriptor.java:143)
+	at org.eclipse.jface.resource.URLImageDescriptor$URLImageDataProvider.getImageData(URLImageDescriptor.java:96)
+	at org.eclipse.swt.internal.DPIUtil.lambda$2(DPIUtil.java:543)
+	at org.eclipse.swt.internal.DPIUtil.getElementAtZoom(DPIUtil.java:572)
+	at org.eclipse.swt.internal.DPIUtil.validateAndGetImageDataAtZoom(DPIUtil.java:543)
+	at org.eclipse.swt.graphics.Image.<init>(Image.java:634)
+	at org.eclipse.jface.resource.URLImageDescriptor.createImage(URLImageDescriptor.java:317)
+	at org.eclipse.jface.resource.ImageDescriptor.createResource(ImageDescriptor.java:229)
+	at org.eclipse.jface.resource.DeviceResourceManager.allocate(DeviceResourceManager.java:56)
+	at org.eclipse.jface.resource.AbstractResourceManager.create(AbstractResourceManager.java:92)
+	at org.eclipse.jface.resource.LazyResourceManager.create(LazyResourceManager.java:95)
+	at org.eclipse.jface.resource.LocalResourceManager.allocate(LocalResourceManager.java:71)
+	at org.eclipse.jface.resource.AbstractResourceManager.create(AbstractResourceManager.java:92)
+	at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.getImage(AbstractContributionItem.java:145)
+	at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.updateIcons(AbstractContributionItem.java:171)
+	at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.update(AbstractContributionItem.java:121)
+	at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.fill(AbstractContributionItem.java:258)
+	at org.eclipse.jface.action.MenuManager.doItemFill(MenuManager.java:728)
+	at org.eclipse.jface.action.MenuManager.update(MenuManager.java:805)
+	at org.eclipse.jface.action.MenuManager.update(MenuManager.java:672)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.scheduleManagerUpdate(MenuManagerRenderer.java:1161)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.processContents(MenuManagerRenderer.java:633)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRenderer.subscribeTopicChildAdded(MenuManagerRenderer.java:320)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	... 91 more
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-09-25 15:02:10.081
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\AI-00'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.jface 2 0 2025-09-25 15:02:14.406
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-09-25 15:02:14.406
+!MESSAGE A conflict occurred for ALT+SHIFT+X R:
+Binding(ALT+SHIFT+X R,
+	ParameterizedCommand(Command(org.eclipse.wst.server.launchShortcut.run,Run on Server,
+		Run the current selection on a server,
+		Category(org.eclipse.debug.ui.category.run,Run/Debug,Run/Debug command category,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.wst.server.launchShortcut.run"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(ALT+SHIFT+X R,
+	ParameterizedCommand(Command(org.eclipse.rap.tools.launch.RAPLaunchShortcut.run,Run RAP Application,
+		Run RAP Application,
+		Category(org.eclipse.debug.ui.category.run,Run/Debug,Run/Debug command category,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.rap.tools.launch.RAPLaunchShortcut.run"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-09-25 15:02:14.406
+!MESSAGE A conflict occurred for ALT+SHIFT+D R:
+Binding(ALT+SHIFT+D R,
+	ParameterizedCommand(Command(org.eclipse.wst.server.launchShortcut.debug,Debug on Server,
+		Debug the current selection on a server,
+		Category(org.eclipse.debug.ui.category.run,Run/Debug,Run/Debug command category,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.wst.server.launchShortcut.debug"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(ALT+SHIFT+D R,
+	ParameterizedCommand(Command(org.eclipse.rap.tools.launch.RAPLaunchShortcut.debug,Debug RAP Application,
+		Debug RAP Application,
+		Category(org.eclipse.debug.ui.category.run,Run/Debug,Run/Debug command category,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.rap.tools.launch.RAPLaunchShortcut.debug"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.oomph.setup.ui 1 0 2025-09-25 15:02:21.124
+!MESSAGE Setup tasks were performed during startup updating 6 preferences. See 'C:\Users\AI-00\eclipse\java-2024-12\eclipse\configuration\org.eclipse.oomph.setup\setup.log' for details

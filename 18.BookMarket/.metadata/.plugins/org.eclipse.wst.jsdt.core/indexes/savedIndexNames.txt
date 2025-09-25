@@ -1,0 +1,6 @@
+INDEX VERSION 1.4+C:\Users\AI-00\Desktop\18.BookMarket\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1025135503.index
+524349642.index
+1561259185.index
+4046904680.index
+1423982238.index
